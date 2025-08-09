@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MathMagic - Aprende Matemáticas Divertidas</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <h1>MathMagic</h1>
+            <div class="user-profile">
+                <span id="user-points">0</span> puntos
+            </div>
+        </header>
+
+        <main class="main-content">
+            <section id="level-selection" class="active">
+                <h2>Elige tu nivel</h2>
+                <div class="levels-grid" id="levels-container"></div>
+            </section>
+
+            <section id="game-screen">
+                <div class="game-header">
+                    <button id="back-button">← Volver</button>
+                    <div class="game-progress">
+                        <span id="current-score">0</span>/<span id="total-questions">5</span>
+                    </div>
+                </div>
+                <div class="game-content" id="game-content"></div>
+            </section>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
